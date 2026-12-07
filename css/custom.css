@@ -146,3 +146,31 @@ body.publications-page main hr {
 .grant-meta {
   color: #555;
 }
+
+/* Academic genealogy: a wider poster with access to the original image. */
+body.genealogy-page {
+  max-width: 1400px;
+}
+
+.genealogy-page main > p {
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.genealogy-figure {
+  margin: 1.5em 0;
+}
+
+.genealogy-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.genealogy-figure figcaption {
+  margin-top: 0.75em;
+  color: #555;
+  text-align: center;
+}
